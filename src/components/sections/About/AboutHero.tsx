@@ -60,7 +60,7 @@ export default function AboutHero() {
         {/* Small Tagline */}
         <div className="hero-tag mb-8 opacity-0">
           <p className="text-[#a3a3a3] text-[10px] sm:text-xs tracking-[0.2em] font-medium uppercase border-b border-white/20 inline-block pb-1">
-            EST. 2014 - LAGOS
+            EST. 2024 - NAIROBI
           </p>
         </div>
 

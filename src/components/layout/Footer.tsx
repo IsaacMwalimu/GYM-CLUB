@@ -12,12 +12,6 @@ export default function Footer() {
       <div className="max-w-360 mx-auto">
         {/* Top Logo Section */}
         <div className="flex flex-col items-center mb-24 md:mb-32">
-          <h1 className="text-6xl md:text-8xl font-bold tracking-tighter mb-2">
-            GIM<span className="text-blue-600">i</span>N
-          </h1>
-          <p className="text-[10px] md:text-xs tracking-[0.3em] text-gray-400 font-mono">
-            PRECISION FITNESS
-          </p>
         </div>
 
         {/* Main Content Grid */}
@@ -66,27 +60,27 @@ export default function Footer() {
               <ul className="flex flex-col gap-4 text-sm text-[#x1a1aa] text-gray-300">
                 <li>
                   <a href="#" className="hover:text-white transition-colors">
-                    <HoverText>Lagos</HoverText>
+                    <HoverText>Westlands</HoverText>
                   </a>
                 </li>
                 <li>
                   <a href="#" className="hover:text-white transition-colors">
-                    <HoverText>London</HoverText>
+                    <HoverText>Kilimani</HoverText>
                   </a>
                 </li>
                 <li>
                   <a href="#" className="hover:text-white transition-colors">
-                    <HoverText>New York</HoverText>
+                    <HoverText>Runda</HoverText>
                   </a>
                 </li>
                 <li>
                   <a href="#" className="hover:text-white transition-colors">
-                    <HoverText>Tokyo</HoverText>
+                    <HoverText>Roysambu</HoverText>
                   </a>
                 </li>
                 <li>
                   <a href="#" className="hover:text-white transition-colors">
-                    <HoverText>Berlin</HoverText>
+                    <HoverText>Parklands</HoverText>
                   </a>
                 </li>
               </ul>
@@ -162,7 +156,7 @@ export default function Footer() {
         {/* Bottom Section (Copyright & Socials) */}
         <div className="border-t border-[#18181b] pt-8 pb-32 lg:pb-60 flex flex-col md:flex-row justify-between items-start md:items-center gap-8 relative z-10">
           <div className="flex gap-6 text-[10px] font-mono tracking-widest text-[#71717a] font-medium uppercase">
-            <span>© 2026 GIMIN®</span>
+            <span>© 2026 ONYX®</span>
             <a href="#" className="hover:text-white transition-colors">
               <HoverText>Privacy</HoverText>
             </a>
@@ -202,12 +196,7 @@ export default function Footer() {
           </div>
         </div>
 
-        {/* Giant Background Text */}
-        <div className="absolute -bottom-10 left-0 right-0 flex justify-center translate-y-[30%] pointer-events-none select-none overflow-hidden ">
-          <span className="text-[21vw] font-bold tracking-tighter text-[#ffffff] leading-none opacity-10 my-12">
-            GIMiN
-          </span>
-        </div>
+
       </div>
     </footer>
   );

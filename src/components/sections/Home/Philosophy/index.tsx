@@ -83,7 +83,7 @@ export default function Philosophy() {
         <div className="lg:col-span-4 xl:col-span-3 flex flex-col justify-end lg:pb-4">
           <div className="max-w-sm">
             <p className="philosophy-text text-white/70 text-xs md:text-[1vw] leading-relaxed font-light mb-6 opacity-0 translate-y-4">
-              GIMIN is not just about moving weights. It is about precision. We
+              ONYX is not just about moving weights. It is about precision. We
               focus on structural integrity and kinetic power, providing the
               technical expertise and grounded stability you need to unlock your
               ultimate potential.
@@ -165,7 +165,7 @@ export default function Philosophy() {
 //                 <div className="lg:col-span-4 flex flex-col justify-end lg:pb-4">
 //                     <div className="max-w-sm">
 //                         <p className="philosophy-text text-[#0a0a0a]/80 text-xs md:text-sm leading-relaxed font-light mb-6 opacity-0 translate-y-4">
-//                             GIMIN is not just about moving weights. It is about precision. We focus on structural integrity and kinetic power, providing the technical expertise and grounded stability you need to unlock your ultimate potential.
+//                             ONYX is not just about moving weights. It is about precision. We focus on structural integrity and kinetic power, providing the technical expertise and grounded stability you need to unlock your ultimate potential.
 //                         </p>
 //                         <p className="philosophy-text text-[#0a0a0a]/80 text-xs md:text-sm leading-relaxed font-light opacity-0 translate-y-4">
 //                             Every lift is deliberate. Every motion is purposeful. Your journey starts with form.

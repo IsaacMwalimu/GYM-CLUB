@@ -101,13 +101,12 @@ export default function AboutPhilosophy() {
           {/* Right: Paragraphs */}
           <div className="lg:w-1/2 phil-desc flex flex-col justify-center gap-6 mt-4 lg:mt-16">
             <p className="text-[#d4d4d4] text-sm md:text-base leading-[1.8] font-light opacity-0">
-              GIMIN was founded in 2026 with a single conviction: most gyms are
+              ONYX was founded in 2026 with a single conviction: most gyms are
               built for entertainment, not results. We built the opposite
               &mdash; a facility stripped of distraction, engineered for output.
             </p>
             <p className="text-[#a3a3a3] text-sm md:text-base leading-[1.8] font-light opacity-0">
-              What started as a 200sqm unit in East London has grown into four
-              facilities across three continents. But the principle hasn&apos;t
+              What started as a premium facility in Kilimani has grown to serve elite athletes across Nairobi. But the principle hasn&apos;t
               changed: every square metre, every piece of equipment, every
               coaching hour exists to move you forward.
             </p>

@@ -13,19 +13,19 @@ if (typeof window !== "undefined") {
 const quotes = [
   {
     quote:
-      "“The detail and precision GIMIN demands is unlike any other studio. It forces you to rethink every single rep.”",
+      "The detail and precision ONYX demands is unlike any other studio. It forces you to rethink every single rep.",
     name: "Alex Rivera",
     title: "Olympic Athlete",
   },
   {
     quote:
-      "“They do not focus on volume; they focus on integrity. I have never felt stronger or more functionally kinetic.”",
+      "They do not focus on volume; they focus on integrity. I have never felt stronger or more functionally kinetic.",
     name: "Sarah Chen",
     title: "Pro CrossFit Competitor",
   },
   {
     quote:
-      "“It is an athletic sanctuary. A perfect blend of technical expertise and relentless drive. Step up, or step aside.”",
+      "It is an athletic sanctuary. A perfect blend of technical expertise and relentless drive. Step up, or step aside.",
     name: "Marcus Thorne",
     title: "Strength & Conditioning Coach",
   },

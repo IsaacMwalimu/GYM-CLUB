@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import Image from "next/image";
 import Link from "next/link";
 import HoverText from "../ui/HoverText";
 import MobileMenu from "./MobileMenu";
@@ -17,9 +18,17 @@ export default function Navbar() {
     >
       <div className="absolute inset-0 pointer-events-none bg-gradient-to-b from-black/50 to-transparent mix-blend-normal"></div>
 
-      <div className="text-white text-3xl font-bold tracking-tighter relative z-10 pointer-events-auto">
-        <Link href="/">
-          GIM<span className="text-blue-600">i</span>N
+      <div className="relative z-10 pointer-events-auto">
+        <Link href="/" className="inline-flex items-center">
+          <div className="relative h-20 w-20 overflow-visible">
+            <Image
+              src="/ONYX-LOGO-Cldr.png"
+              alt="Onyx logo"
+              fill
+              className="object-contain scale-125"
+            />
+          </div>
+          <span className="sr-only">ONYX</span>
         </Link>
       </div>
 

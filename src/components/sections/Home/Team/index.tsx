@@ -102,7 +102,7 @@ export default function Team() {
 
           <div className="max-w-[400px] lg:mb-8">
             <p className="team-description text-[#a3a3a3] text-sm md:text-[15px] leading-[1.8] font-light opacity-0">
-              Every coach at GIMIN is a specialist. We do not hire generalists —
+              Every coach at ONYX is a specialist. We do not hire generalists —
               we recruit athletes, technicians, and movement experts who have
               lived what they teach.
             </p>

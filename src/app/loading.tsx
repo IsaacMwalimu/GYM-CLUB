@@ -70,7 +70,7 @@ export default function Loading() {
     { scope: containerRef },
   );
 
-  const brandName = "GIMiN";
+  const brandName = "ONYX";
 
   return (
     <div

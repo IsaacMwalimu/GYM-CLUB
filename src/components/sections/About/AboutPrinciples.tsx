@@ -20,7 +20,7 @@ const principles = [
     num: "02",
     title: "SPECIALIST COACHING",
     description:
-      "Every coach at GIMIN has competed at national or international level. We do not hire generalists — we recruit technicians.",
+      "Every coach at ONYX has competed at national or international level. We do not hire generalists — we recruit technicians.",
   },
   {
     num: "03",

@@ -2,29 +2,23 @@ import Link from "next/link";
 
 const locations = [
   {
-    city: "LAGOS",
-    address: "Lekki Phase 2, lekki, Lagos",
-    phone: "+234 90 7123 4567",
+    city: "KILIMANI",
+    address: "Kilimani, Nairobi, Kenya",
+    phone: "+254 700 000 000",
     hours: "05:00 - 22:00 daily",
   },
   {
-    city: "NEW YORK",
-    address: "88 Warren St, Tribeca, NY 10007",
-    phone: "+1 212 555 0199",
-    hours: "05:00 - 23:00 daily",
-  },
-  {
-    city: "TOKYO",
-    address: "3-14-1 Roppongi, Minato-ku",
-    phone: "+81 3 1234 5678",
-    hours: "06:00 - 22:00 daily",
+    city: "RUNDA",
+    address: "Runda, Nairobi, Kenya",
+    phone: "+254 700 000 001",
+    hours: "05:00 - 22:00 daily",
   },
 ];
 
 const socials = [
-  { name: "Instagram", handle: "@gimin.fit", href: "#" },
-  { name: "X / Twitter", handle: "@gimin", href: "#" },
-  { name: "Facebook", handle: "GIMIN Training", href: "#" },
+  { name: "Instagram", handle: "@theburncclub.fit", href: "#" },
+  { name: "X / Twitter", handle: "@theburncclub", href: "#" },
+  { name: "Facebook", handle: "ONYX Training", href: "#" },
 ];
 
 export default function ContactInfo() {
@@ -199,10 +193,10 @@ export default function ContactInfo() {
             GENERAL ENQUIRIES
           </p>
           <a
-            href="mailto:hello@gimin.com"
+            href="mailto:hello@theburncub.com"
             className="text-white font-bold hover:text-blue-700 transition-colors"
           >
-            hello@gimin.com
+            hello@theburncub.com
           </a>
         </div>
       </div>

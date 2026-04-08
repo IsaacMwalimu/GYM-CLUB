@@ -3,7 +3,7 @@ import Link from "next/link";
 const tiers = [
   {
     name: "FOUNDATION",
-    price: "89",
+    price: "14,000",
     description:
       "For those beginning their strength journey with structure and accountability.",
     features: [
@@ -19,7 +19,7 @@ const tiers = [
   },
   {
     name: "PERFORMANCE",
-    price: "179",
+    price: "28,000",
     description:
       "For intermediate to advanced athletes seeking measurable, data-backed progress.",
     features: [
@@ -36,7 +36,7 @@ const tiers = [
   },
   {
     name: "ELITE",
-    price: "349",
+    price: "55,000",
     description:
       "1-on-1 specialist coaching for competitive athletes and high-performers.",
     features: [
@@ -95,7 +95,7 @@ export default function PricingTiers() {
 
               <div className="mb-6 flex items-baseline gap-1">
                 <span className="text-5xl font-bold text-white leading-none">
-                  £{tier.price}
+                  KES {tier.price}
                 </span>
                 <span className="text-zinc-500 text-sm">/mo</span>
               </div>

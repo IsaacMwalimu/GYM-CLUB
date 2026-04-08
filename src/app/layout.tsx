@@ -18,8 +18,8 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: {
-    default: "GIMIN | The Global Standard in Precision Fitness",
-    template: "%s | GIMIN",
+    default: "ONYX | The Global Standard in Precision Fitness",
+    template: "%s | ONYX",
   },
   description:
     "A sanctuary for the dedicated. We engineer raw potential into absolute performance through precision training, elite conditioning, and relentless drive.",
@@ -28,20 +28,20 @@ export const metadata: Metadata = {
     "athletic performance",
     "strength and conditioning",
     "elite training",
-    "GIMIN",
+    "ONYX",
   ],
   openGraph: {
-    title: "GIMIN | Precision Fitness",
+    title: "ONYX | Precision Fitness",
     description:
       "Train at the global standard. We engineer raw potential into absolute performance.",
-    // url: "https://gimin.com",
-    siteName: "GIMIN",
+    // url: "https://theburncub.com",
+    siteName: "ONYX",
     images: [
       {
         url: "/testbg2.png",
         width: 1200,
         height: 630,
-        alt: "GIMIN Precision Fitness",
+        alt: "ONYX Precision Fitness",
       },
     ],
     locale: "en_US",
@@ -49,7 +49,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "GIMIN | Precision Fitness",
+    title: "ONYX | Precision Fitness",
     description:
       "Train at the global standard. We engineer raw potential into absolute performance.",
     images: ["/testbg2.png"],

@@ -80,7 +80,7 @@ export default function Hero() {
       <div className="absolute bottom-5 right-10 flex w-[53%] justify-between items-end p-0 pointer-events-auto z-10">
         <button className="cta-anim hidden md:flex px-10 py-4 bg-white text-xs tracking-[0.25em] uppercase font-bold hover:bg-white/90 transition-colors shadow-[0_0_30px_rgba(255,255,255,0.2)] relative overflow-hidden rounded-full">
           <span className="relative z-10 transition-all duration-300 ease-out text-black">
-            <HoverText>Join GIMiN</HoverText>
+            <HoverText>Join ONYX</HoverText>
           </span>
         </button>
 
