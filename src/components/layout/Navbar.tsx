@@ -22,7 +22,7 @@ export default function Navbar() {
         <Link href="/" className="inline-flex items-center">
           <div className="relative h-20 w-20 overflow-visible">
             <Image
-              src="/ONYX-LOGO-Cldr.png"
+              src="/ONYX-LOGO-Cldr.webp"
               alt="Onyx logo"
               fill
               className="object-contain scale-125"

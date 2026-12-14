@@ -38,9 +38,9 @@ export const metadata: Metadata = {
     siteName: "ONYX",
     images: [
       {
-        url: "/testbg2.png",
+        url: "/og-image.jpg",
         width: 1200,
-        height: 630,
+        height: 800,
         alt: "ONYX Precision Fitness",
       },
     ],
@@ -52,7 +52,7 @@ export const metadata: Metadata = {
     title: "ONYX | Precision Fitness",
     description:
       "Train at the global standard. We engineer raw potential into absolute performance.",
-    images: ["/testbg2.png"],
+    images: ["/og-image.jpg"],
   },
 };
 

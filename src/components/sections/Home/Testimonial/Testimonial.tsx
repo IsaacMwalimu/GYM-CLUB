@@ -130,7 +130,7 @@ export default function Testimonials() {
           className="absolute -top-[15%] left-0 w-full h-[130%] z-0"
         >
           <Image
-            src="/testbg2.png"
+            src="/testbg2.webp"
             alt="Parallax Background"
             fill
             sizes="100vw"

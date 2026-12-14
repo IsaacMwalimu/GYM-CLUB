@@ -17,19 +17,19 @@ const pillars = [
     id: "strength",
     title: "Strength",
     desc: "Build the foundation. Raw power.",
-    image: "/strength.png",
+    image: "/strength.webp",
   },
   {
     id: "mobility",
     title: "Mobility",
     desc: "Unlock fluidity. Precision movement.",
-    image: "/mobility.png",
+    image: "/mobility.webp",
   },
   {
     id: "conditioning",
     title: "Conditioning",
     desc: "Enhance endurance. Relentless drive.",
-    image: "/conditioning.png",
+    image: "/conditioning.webp",
   },
 ];
 

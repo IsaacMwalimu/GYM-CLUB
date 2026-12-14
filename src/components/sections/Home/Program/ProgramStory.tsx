@@ -72,7 +72,7 @@ export default function ProgramStory() {
               >
                 <div className="w-full h-full transition-transform duration-700 hover:scale-110 relative">
                   <Image
-                    src={`/scatteredImages/scatter-${index}.png`}
+                    src={`/scatteredImages/scatter-${index}.webp`}
                     alt={`Program detail ${index}`}
                     fill
                     sizes="(max-width: 768px) 30vw, (max-width: 1200px) 25vw, 20vw"

@@ -87,7 +87,7 @@ export default function ContactForm() {
 
       <div className="relative w-full md:h-[700px] h-[450px] mt-10 overflow-hidden bg-[#111]">
         <Image
-          src="/scatteredImages/scatter-0.png"
+          src="/scatteredImages/scatter-0.webp"
           alt="Contact Support"
           fill
           sizes="(max-width: 768px) 100vw, 50vw"

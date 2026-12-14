@@ -14,22 +14,22 @@ const teamMembers = [
   {
     name: "MARCUS CHiDI",
     role: "HEAD COACH - STRENGTH & POWER",
-    image: "/cole.png",
+    image: "/cole.webp",
   },
   {
     name: "ELENA VOSS",
     role: "PERFORMANCE COACH - CONDITIONING",
-    image: "/elena.png",
+    image: "/elena.webp",
   },
   {
     name: "JAMES ARCHER",
     role: "S&C SPECIALIST - ENDURANCE",
-    image: "/james.png",
+    image: "/james.webp",
   },
   {
     name: "RINA TANAKA",
     role: "MOVEMENT COACH - MOBILITY",
-    image: "/rina.png",
+    image: "/rina.webp",
   },
 ];
 

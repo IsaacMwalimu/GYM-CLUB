@@ -44,7 +44,7 @@ export default function AboutHero() {
         <div className="absolute inset-0 bg-neutral-700 animate-pulse -z-20" />
 
         <Image
-          src="/giminheroimage.png"
+          src="/giminheroimage.webp"
           alt="Dark moody gym background"
           fill
           priority

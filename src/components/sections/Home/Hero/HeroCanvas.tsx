@@ -39,7 +39,7 @@ export default function HeroCanvas({ onReady }: { onReady?: () => void }) {
     // 1. SMART PRELOADING
     // const loadFrame = (index: number) => {
     //   const img = new Image();
-    //   img.src = `/imageFrame/ezgif-frame-${index.toString().padStart(3, "0")}.png`;
+    //   img.src = `/imageFrame/ezgif-frame-${index.toString().padStart(3, "0")}.webp`;
     //   img.onload = () => {
     //     imagesRef.current[index - 1] = img;
     //     // If the user scrolled to this frame while it was loading, draw it immediately
@@ -51,7 +51,7 @@ export default function HeroCanvas({ onReady }: { onReady?: () => void }) {
 
     const loadFrame = (index: number) => {
       const img = new Image();
-      img.src = `/imageFrame/ezgif-frame-${index.toString().padStart(3, "0")}.png`;
+      img.src = `/imageFrame/ezgif-frame-${index.toString().padStart(3, "0")}.webp`;
       img.onload = () => {
         imagesRef.current[index - 1] = img;
 
